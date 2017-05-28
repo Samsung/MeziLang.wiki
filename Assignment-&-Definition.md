@@ -24,6 +24,7 @@
 
 * It defines 'plus' function which add 2 parameters.
 
+* '->int' means that this 'plus' function returns 'int' type.
 
 #### Function assignment 
 
