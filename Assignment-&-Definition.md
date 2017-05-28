@@ -26,6 +26,14 @@
 
 * '->int' means that this 'plus' function returns 'int' type.
 
+* Function also can be defined as follows.
+
+```
+    fn plus(a:int, b:int)->int { 
+        return a + b
+    } 
+```
+ 
 #### Function assignment 
 
 ````
