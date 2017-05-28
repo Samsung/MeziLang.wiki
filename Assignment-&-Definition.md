@@ -13,7 +13,7 @@
     a = 10
 ```
 * 'a' is mutable.
-* Value can be re-assigned to 'a'
+* Value can be re-assigned to variable 'a'
      
 ## Function definition, and assignment
 
@@ -33,3 +33,4 @@
 ````
 
 * It assigns function reference to 'plus' variable.
+* Another function reference which signature is '(a:int, b:int)->int' can be re-assigned to variable 'plus'
